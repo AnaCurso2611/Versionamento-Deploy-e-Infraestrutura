@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Versionamento, Deploy e Infraestrutura</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0078ff, #00b4d8);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    main {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 320px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 1.5rem;
+    }
+
+    .card h2 {
+      color: #0078ff;
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+    }
+
+    .card p {
+      font-size: 1rem;
+      text-align: justify;
+    }
+
+    footer {
+      text-align: center;
+      background: #0078ff;
+      color: white;
+      padding: 1rem;
+      margin-top: 3rem;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 768px) {
+      .card {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Versionamento, Deploy e Infraestrutura</h1>
+    <p>Conceitos essenciais do desenvolvimento web moderno</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <img src="https://coodesh.com/blog/wp-content/uploads/2022/08/versionamento-de-projetos-1152x655.jpg" alt="Versionamento Git">
+      <div class="card-content">
+        <h2>1. Versionamento</h2>
+        <p>
+          O versionamento é o controle das versões do código-fonte. Ele registra cada mudança feita nos arquivos e permite que várias pessoas trabalhem no mesmo projeto sem sobrescrever o código uma da outra. 
+          A ferramenta mais usada é o <strong>Git</strong>, com serviços como <em>GitHub</em>, <em>GitLab</em> e <em>Bitbucket</em>.
+          Cada “commit” representa um ponto salvo no histórico do projeto.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i0.wp.com/www.cienciaedados.com/wp-content/uploads/2021/02/Gradio-vs-Streamlit-vs-Dash-vs-Flask-scaled.jpg?fit=850%2C510&ssl=1" alt="Deploy Web">
+      <div class="card-content">
+        <h2>2. Deploy</h2>
+        <p>
+          O deploy é o processo de colocar o site ou aplicação no ar, tornando-o acessível pela internet.
+          Pode ser feito manualmente ou de forma automatizada (CI/CD).
+          Plataformas como <strong>Vercel</strong>, <strong>Netlify</strong>, <strong>GitHub Pages</strong> e <strong>Heroku</strong> são muito usadas.
+          Exemplo: você finaliza o site localmente e faz o deploy para que qualquer pessoa acesse pelo link.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://riccol.com.br/wp-content/uploads/2021/07/infraestruturadeti-1024x666.png" alt="Infraestrutura Web">
+      <div class="card-content">
+        <h2>3. Infraestrutura</h2>
+        <p>
+          A infraestrutura é o conjunto de recursos que mantém o sistema funcionando: servidores, banco de dados, rede, DNS, armazenamento e segurança.
+          Hoje, é comum usar infraestrutura em nuvem (<em>cloud</em>), como <strong>AWS</strong>, <strong>Azure</strong> e <strong>Google Cloud</strong>, que permitem escalar de acordo com a demanda.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 - Conceitos de Desenvolvimento Web | Criado por Ana Clara</p>
+  </footer>
+</body>
+</html>
